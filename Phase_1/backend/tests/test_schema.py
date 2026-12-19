@@ -1,4 +1,4 @@
-import re
+﻿import re
 from pathlib import Path
 
 SQL = (Path(__file__).resolve().parents[2] / "supabase/migrations/0001_schema.sql").read_text()

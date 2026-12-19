@@ -1,4 +1,4 @@
-"""The one interface every data provider implements.
+﻿"""The one interface every data provider implements.
 
 Switching to a paid API later means writing one new adapter and changing config.
 Adapters are written in Phase 4. If a provider has no value, return None:

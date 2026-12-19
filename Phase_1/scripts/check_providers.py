@@ -1,4 +1,4 @@
-"""Phase 1 check: make one real call to each provider and report what the free
+﻿"""Phase 1 check: make one real call to each provider and report what the free
 plan actually returns (season access, rate-limit headers, fields).
 
 Run:  python scripts/check_providers.py

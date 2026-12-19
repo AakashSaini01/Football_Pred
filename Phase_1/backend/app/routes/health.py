@@ -1,4 +1,4 @@
-from flask import Blueprint, g, jsonify
+﻿from flask import Blueprint, g, jsonify
 
 from ..auth import require_auth
 

@@ -1,4 +1,4 @@
-import pytest
+﻿import pytest
 import requests
 
 from app import create_app

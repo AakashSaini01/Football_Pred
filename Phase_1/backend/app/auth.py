@@ -1,4 +1,4 @@
-from functools import wraps
+﻿from functools import wraps
 
 import requests
 from flask import current_app, g, jsonify, request
